@@ -144,7 +144,6 @@ unique_ids:
     server_marketing.task_service: '1778324153240572778528486.606'
     server_payments: '1778321600415227108504066.10294'
     server_payments.invoice_service: '1778325455384122581410540.02814'
-    server_payments.paystack_service: '177832541384739044583146.07095'
     server_payments.stripe_service: '1778325384094223383644865.41074'
     server_payments.webhook_handlers: '1778325470623845696850540.4503'
     server_services: '1778321549439258459856730.59314'

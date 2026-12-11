@@ -3,6 +3,7 @@
 __pycache__
 .anvil-data
 .opencode/
+.claude/
 agents.md
 opencode.json
 /.anvil/
@@ -14,3 +15,6 @@ credentials*
 .venv/
 .gbrain/
 .gstack/
+
+# Archive folders stay on the PC only
+archive/
